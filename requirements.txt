@@ -1,0 +1,22 @@
+# SightWatch — Requirements
+# Install with: pip install -r requirements.txt
+
+streamlit>=1.35.0
+opencv-python>=4.9.0
+numpy>=1.26.0
+pandas>=2.2.0
+Pillow>=10.3.0
+ultralytics>=8.2.0          # YOLOv8 object detection
+
+# InsightFace / ArcFace face recognition
+# Pick ONE of the two onnxruntime lines below:
+insightface>=0.7.3
+
+# ✅ Apple Silicon M1/M2/M3 (arm64):
+onnxruntime-silicon>=1.16.0
+
+# ✅ Intel Mac / Linux / Windows (comment out silicon line above, uncomment this):
+# onnxruntime>=1.18.0
+
+pyzbar>=0.1.9               # 1D barcode scanning
+twilio>=9.0.0               # WhatsApp alerts
